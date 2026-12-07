@@ -20,6 +20,9 @@ Key Business Requirements
 
 Can Toman Bike Share increase its rental prices next year without negatively affecting customer demand?
 
+<img width="1030" height="463" alt="image" src="https://github.com/user-attachments/assets/e078bfd7-7637-4488-9723-da05f966af3c" />
+
+
 ### Tools and Technologies
 
 - Microsoft SQL Server – Database creation and data querying.
